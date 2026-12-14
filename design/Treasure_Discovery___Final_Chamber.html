@@ -1,0 +1,207 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Treasure Discovery &amp; Final Chamber — SPARKY: THE CURSE OF BLACKWOOD</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1d9f568a7dc52a42===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#EEC05B',
+        'on-primary': '#402D00',
+        'primary-container': '#C89D3C',
+        'on-primary-container': '#261A00',
+        'secondary': '#FFB3B2',
+        'on-secondary': '#640A16',
+        'secondary-container': '#87262C',
+        'on-secondary-container': '#FFDAD9',
+        'tertiary': '#DABAF5',
+        'on-tertiary': '#3E2555',
+        'tertiary-container': '#553B6D',
+        'on-tertiary-container': '#F1DBFF',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#151219',
+        'on-background': '#E8E0EA',
+        'surface': '#151219',
+        'surface-dim': '#100D14',
+        'surface-bright': '#3C3840',
+        'surface-container-lowest': '#100D14',
+        'surface-container-low': '#1D1A21',
+        'surface-container': '#221E26',
+        'surface-container-high': '#2C2830',
+        'surface-container-highest': '#37333B',
+        'on-surface': '#E8E0EA',
+        'surface-variant': '#4E4636',
+        'on-surface-variant': '#D2C5B1',
+        'outline': '#9A8F7D',
+        'outline-variant': '#4E4636',
+        'inverse-surface': '#E8E0EA',
+        'inverse-on-surface': '#332F37',
+        'inverse-primary': '#795900',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '10px',
+        'lg': '14px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cinzel"', 'sans-serif'],
+        'headline': ['"Cinzel"', 'sans-serif'],
+        'title': ['"Proza Libre"', 'sans-serif'],
+        'body': ['"Proza Libre"', 'sans-serif'],
+        'label': ['"Proza Libre"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '1px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '1px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0.75px', fontWeight: '700' }],
+        'headline-lg': ['30px', { lineHeight: '38px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Proza+Libre:wght@400;600&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <div class="relative min-h-screen w-full overflow-hidden flex flex-col justify-between">
+    <!-- Full-Bleed Final Treasure Chamber Artwork -->
+    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCH-cLl2JsJuBn9QUvibIo8NBHPiIXq5HT-Lreh306mi8tKz3I7AGZFqWu_fU8zJZdWFT6ZkA_QJfVxPgw2dHyARL2q5fZW3QAJJtQdu62w5tLm7gneuGAYbcCbUFaUYf2Q-5Slvw22arOd7VwMrjMgJ78SVjd7t43bLOhiMlgj1Uwl5e5LNF7VUtWYp-TrxwllcFwLIKIEMsrX4vTX1eNrZVA-mIflycuGJ_foqQG8kKFMs-7DuKLxMGcE" alt="Secret Blackwood Treasure Chamber with massive antique chest overflowing with gold bars, diamonds, and family documents" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="03a85077dc5c3de0===../../images/treasure_chamber.jpg">
+    <div class="absolute inset-0 bg-gradient-to-t from-surface-dim via-surface-dim/40 to-surface-dim/85 pointer-events-none"></div>
+
+    <!-- Header Achievement Banner -->
+    <header class="relative z-10 w-full max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl pt-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+      <div>
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-primary uppercase tracking-widest">Major Story Discovery • Vault Unlocked</p>
+        <h1 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface">THE BLACKWOOD TREASURE CHAMBER</h1>
+      </div>
+
+      <div class="px-gutter-lg py-gutter-sm rounded-md bg-surface-container-low/95 border border-primary flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">diamond</span>
+        <div>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant uppercase">True Estate Fortune</p>
+          <p data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums">₹20,00,00,00,000 (₹20 Billion)</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Center Vault Contents & Fate Decision -->
+    <main class="relative z-10 w-full max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl py-gutter-lg flex flex-col gap-gutter-lg">
+      <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+        <article class="p-gutter-md rounded-md bg-surface-container-low/90 border border-primary/50 flex flex-col gap-gutter-xs">
+          <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">savings</span>
+          <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-primary">Gold Bars &amp; Jewellery</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Antique bullion, royal diamonds, and ruby heirlooms.</p>
+        </article>
+        <article class="p-gutter-md rounded-md bg-surface-container-low/90 border border-outline-variant flex flex-col gap-gutter-xs">
+          <span class="material-symbols-outlined text-tertiary text-headline-md" aria-hidden="true">description</span>
+          <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Family Documents</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Sealed deeds proving Victor&#39;s deception.</p>
+        </article>
+        <article class="p-gutter-md rounded-md bg-surface-container-low/90 border border-outline-variant flex flex-col gap-gutter-xs">
+          <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">map</span>
+          <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Original Treasure Map</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Completed parchment charting all estate vaults.</p>
+        </article>
+        <article class="p-gutter-md rounded-md bg-surface-container-low/90 border border-outline-variant flex flex-col gap-gutter-xs">
+          <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">vpn_key</span>
+          <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">The Blackwood Key</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Master brass key to the family legacy chest.</p>
+        </article>
+      </section>
+
+      <!-- Final Moral Choice -->
+      <section class="p-gutter-lg rounded-md bg-surface-container-low/95 border border-primary/60 flex flex-col gap-gutter-md">
+        <div>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-primary uppercase tracking-wider">Final Decision</p>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Decide the Fate of the Blackwood Fortune</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+          <button type="button" onclick="chooseFate(&#39;GOOD ENDING — THE LEGACY: Sparky exposes Victor and frees the Guardian.&#39;)" class="p-gutter-md rounded bg-primary text-on-primary text-left flex flex-col gap-gutter-xs hover:bg-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-headline text-label-lg uppercase">Expose Victor&#39;s Greed</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md">Release the Guardian and protect the treasure.</span>
+          </button>
+
+          <button type="button" onclick="chooseFate(&#39;BAD ENDING — THE GREED: Victor claims the gold, but the Guardian seals him inside.&#39;)" class="p-gutter-md rounded bg-secondary-container text-on-secondary-container border border-secondary/50 text-left flex flex-col gap-gutter-xs hover:bg-error-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-headline text-label-lg uppercase">Hand Over to Victor</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md">Take your ₹20 lakh payout and walk away.</span>
+          </button>
+
+          <button type="button" onclick="chooseFate(&#39;SECRET ENDING — THE LAST HEIR: Sparky delivers the deed to the surviving Blackwood heir.&#39;)" class="p-gutter-md rounded bg-tertiary-container text-on-tertiary-container border border-tertiary/50 text-left flex flex-col gap-gutter-xs hover:bg-surface-container-high transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-headline text-label-lg uppercase">Find the Last Heir</span>
+            <span data-design-text-token="body-md" class="font-body text-body-md">Requires all 6 clues &amp; Shimla letter.</span>
+          </button>
+        </div>
+
+        <p id="fate-outcome" class="hidden p-gutter-sm rounded bg-surface-container border border-primary/50 font-body text-body-md text-primary"></p>
+      </section>
+    </main>
+
+    <footer class="relative z-10 w-full max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl pb-gutter-lg">
+      <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">VICTOR OFFERED ₹20 LAKH • TRUE VALUE ₹20 BILLION</p>
+    </footer>
+  </div>
+
+  <script>
+    function chooseFate(text) {
+      var el = document.getElementById('fate-outcome');
+      el.textContent = text;
+      el.classList.remove('hidden');
+    }
+  </script>
+
+
+</body></html>

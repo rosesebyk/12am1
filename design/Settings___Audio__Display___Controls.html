@@ -1,0 +1,209 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Settings — SPARKY: THE CURSE OF BLACKWOOD</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1d9f568a7dc52a42===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#EEC05B',
+        'on-primary': '#402D00',
+        'primary-container': '#C89D3C',
+        'on-primary-container': '#261A00',
+        'secondary': '#FFB3B2',
+        'on-secondary': '#640A16',
+        'secondary-container': '#87262C',
+        'on-secondary-container': '#FFDAD9',
+        'tertiary': '#DABAF5',
+        'on-tertiary': '#3E2555',
+        'tertiary-container': '#553B6D',
+        'on-tertiary-container': '#F1DBFF',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#151219',
+        'on-background': '#E8E0EA',
+        'surface': '#151219',
+        'surface-dim': '#100D14',
+        'surface-bright': '#3C3840',
+        'surface-container-lowest': '#100D14',
+        'surface-container-low': '#1D1A21',
+        'surface-container': '#221E26',
+        'surface-container-high': '#2C2830',
+        'surface-container-highest': '#37333B',
+        'on-surface': '#E8E0EA',
+        'surface-variant': '#4E4636',
+        'on-surface-variant': '#D2C5B1',
+        'outline': '#9A8F7D',
+        'outline-variant': '#4E4636',
+        'inverse-surface': '#E8E0EA',
+        'inverse-on-surface': '#332F37',
+        'inverse-primary': '#795900',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '10px',
+        'lg': '14px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cinzel"', 'sans-serif'],
+        'headline': ['"Cinzel"', 'sans-serif'],
+        'title': ['"Proza Libre"', 'sans-serif'],
+        'body': ['"Proza Libre"', 'sans-serif'],
+        'label': ['"Proza Libre"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '1px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '1px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0.75px', fontWeight: '700' }],
+        'headline-lg': ['30px', { lineHeight: '38px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Proza+Libre:wght@400;600&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <div class="relative min-h-screen w-full flex flex-col justify-between bg-surface-dim">
+    <header class="w-full max-w-5xl mx-auto px-gutter-lg lg:px-gutter-xl pt-gutter-lg pb-gutter-md flex flex-wrap items-center justify-between gap-gutter-md border-b border-outline-variant/60">
+      <div class="flex items-center gap-gutter-md">
+        <button type="button" aria-label="Back to Main Menu" class="inline-flex items-center justify-center w-10 h-10 rounded bg-surface-container-high text-on-surface border border-outline-variant hover:border-primary hover:text-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+        </button>
+        <div>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-primary uppercase tracking-widest">Preferences</p>
+          <h1 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface">SETTINGS</h1>
+        </div>
+      </div>
+
+      <span id="settings-saved" class="hidden px-gutter-md py-gutter-xs rounded bg-primary/20 border border-primary text-primary font-label text-label-sm uppercase">Saved</span>
+    </header>
+
+    <main class="w-full max-w-5xl mx-auto px-gutter-lg lg:px-gutter-xl py-gutter-lg grid grid-cols-1 lg:grid-cols-2 gap-gutter-xl flex-1 items-start">
+      <!-- Audio & Atmosphere -->
+      <section class="p-gutter-lg rounded-md bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-lg">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-primary border-b border-outline-variant pb-gutter-sm">Audio &amp; Horror Atmosphere</h2>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <label for="master-vol" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Master Volume</label>
+            <span id="master-val" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary tabular-nums">85%</span>
+          </div>
+          <input id="master-vol" type="range" min="0" max="100" value="85" oninput="document.getElementById(&#39;master-val&#39;).textContent=this.value+&#39;%&#39;" class="w-full accent-primary bg-surface-container-highest rounded">
+        </div>
+
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between">
+            <label for="ghost-vol" data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Guardian Audio Cues</label>
+            <span id="ghost-val" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary tabular-nums">100%</span>
+          </div>
+          <input id="ghost-vol" type="range" min="0" max="100" value="100" oninput="document.getElementById(&#39;ghost-val&#39;).textContent=this.value+&#39;%&#39;" class="w-full accent-secondary bg-surface-container-highest rounded">
+        </div>
+
+        <div class="flex items-center justify-between pt-gutter-sm border-t border-outline-variant">
+          <div>
+            <p data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Drifting Fog &amp; Dust Particles</p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Atmospheric lighting in hallways</p>
+          </div>
+          <input type="checkbox" checked aria-label="Toggle drifting fog" class="w-5 h-5 rounded bg-surface-container-high border-outline-variant text-primary focus:ring-primary">
+        </div>
+
+        <div class="flex items-center justify-between">
+          <div>
+            <p data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface">Candlelight Flicker</p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Warn visually before blackouts</p>
+          </div>
+          <input type="checkbox" checked aria-label="Toggle candlelight flicker" class="w-5 h-5 rounded bg-surface-container-high border-outline-variant text-primary focus:ring-primary">
+        </div>
+      </section>
+
+      <!-- Controls Reference -->
+      <section class="p-gutter-lg rounded-md bg-surface-container-low border border-outline-variant flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-primary border-b border-outline-variant pb-gutter-sm">Controls Mapping</h2>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between p-gutter-sm rounded bg-surface-container border border-outline-variant">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Move Cleaner</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded bg-surface-container-high text-primary">WASD / Arrows</span>
+          </div>
+          <div class="flex items-center justify-between p-gutter-sm rounded bg-surface-container border border-outline-variant">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Interact / Open / Collect</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded bg-surface-container-high text-primary">E</span>
+          </div>
+          <div class="flex items-center justify-between p-gutter-sm rounded bg-surface-container border border-outline-variant">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Select &amp; Inspect Objects</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded bg-surface-container-high text-primary">Mouse Click</span>
+          </div>
+          <div class="flex items-center justify-between p-gutter-sm rounded bg-surface-container border border-outline-variant">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Use Cleaning Tool / Sacred Cross</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded bg-surface-container-high text-primary">Space</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="w-full max-w-5xl mx-auto px-gutter-lg lg:px-gutter-xl pb-gutter-lg pt-gutter-md border-t border-outline-variant/60 flex items-center justify-end gap-gutter-md">
+      <button type="button" class="px-gutter-lg py-gutter-md rounded bg-surface-container-high text-on-surface border border-outline-variant hover:border-primary">
+        <span data-design-text-token="label-lg" class="font-headline text-label-lg uppercase">RESET DEFAULTS</span>
+      </button>
+      <button type="button" onclick="document.getElementById(&#39;settings-saved&#39;).classList.remove(&#39;hidden&#39;)" class="px-gutter-xl py-gutter-md rounded bg-primary text-on-primary hover:bg-primary-container">
+        <span data-design-text-token="label-lg" class="font-headline text-label-lg uppercase">SAVE SETTINGS</span>
+      </button>
+    </footer>
+  </div>
+
+
+
+</body></html>

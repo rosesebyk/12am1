@@ -1,0 +1,274 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPARKY: THE CURSE OF BLACKWOOD — Main Menu</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1d9f568a7dc52a42===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#EEC05B',
+        'on-primary': '#402D00',
+        'primary-container': '#C89D3C',
+        'on-primary-container': '#261A00',
+        'secondary': '#FFB3B2',
+        'on-secondary': '#640A16',
+        'secondary-container': '#87262C',
+        'on-secondary-container': '#FFDAD9',
+        'tertiary': '#DABAF5',
+        'on-tertiary': '#3E2555',
+        'tertiary-container': '#553B6D',
+        'on-tertiary-container': '#F1DBFF',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#151219',
+        'on-background': '#E8E0EA',
+        'surface': '#151219',
+        'surface-dim': '#100D14',
+        'surface-bright': '#3C3840',
+        'surface-container-lowest': '#100D14',
+        'surface-container-low': '#1D1A21',
+        'surface-container': '#221E26',
+        'surface-container-high': '#2C2830',
+        'surface-container-highest': '#37333B',
+        'on-surface': '#E8E0EA',
+        'surface-variant': '#4E4636',
+        'on-surface-variant': '#D2C5B1',
+        'outline': '#9A8F7D',
+        'outline-variant': '#4E4636',
+        'inverse-surface': '#E8E0EA',
+        'inverse-on-surface': '#332F37',
+        'inverse-primary': '#795900',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '10px',
+        'lg': '14px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cinzel"', 'sans-serif'],
+        'headline': ['"Cinzel"', 'sans-serif'],
+        'title': ['"Proza Libre"', 'sans-serif'],
+        'body': ['"Proza Libre"', 'sans-serif'],
+        'label': ['"Proza Libre"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '1px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '1px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0.75px', fontWeight: '700' }],
+        'headline-lg': ['30px', { lineHeight: '38px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Proza+Libre:wght@400;600&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    @keyframes fogDrift {
+      0% { transform: translateX(-4%) translateY(0); opacity: 0.35; }
+      50% { transform: translateX(4%) translateY(-1%); opacity: 0.55; }
+      100% { transform: translateX(-4%) translateY(0); opacity: 0.35; }
+    }
+    @keyframes candleFlicker {
+      0%, 100% { opacity: 0.85; }
+      45% { opacity: 0.95; }
+      50% { opacity: 0.65; }
+      55% { opacity: 0.92; }
+    }
+    .fog-layer { animation: fogDrift 16s ease-in-out infinite; }
+    .candle-flicker { animation: candleFlicker 4s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .fog-layer, .candle-flicker { animation: none; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+
+  <div class="relative min-h-screen w-full overflow-hidden flex flex-col justify-between">
+    <!-- Full-bleed Haunted Mansion Backdrop -->
+    <img src="https://lh3.googleusercontent.com/aida/ALJJyrATF0YVljoYkGEjjEopIN7L64LKpe89PFrDaL1JPM-7NkYKn0-keMEoLSxguk59ecAO33T4a5mXm7AOnLcQWug5ju79KG_pJpCFh2K-Eu4b9EwUJJduPOOvYa2mv6F3Y2_N9hgLQINd1LGS6FeuAdtKh2a2sVqM-jPnQ7pEzpTa0AsqmjnJ19ZRXruOWpyVabYspcdGjhaAOCgJhs8RZWsc2l7HAq0VbgPNSqxcplfP644rMLHe246T8HBgh0K7MVU-" alt="Abandoned Blackwood Mansion under a full moon with bats and glowing windows" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="db020166c969dd2e===../../images/mansion_exterior_night.jpg">
+
+    <!-- Atmospheric Vignette & Fog Scrims -->
+    <div class="absolute inset-0 bg-gradient-to-r from-surface-dim/95 via-surface-dim/75 to-surface-dim/40"></div>
+    <div class="absolute inset-0 bg-gradient-to-t from-surface-dim via-transparent to-surface-dim/70"></div>
+    <div class="fog-layer pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-surface-container-lowest/80 via-tertiary-container/15 to-transparent"></div>
+
+    <!-- Top Bar: Game Version & Sound Status -->
+    <header class="relative z-20 w-full max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl pt-gutter-lg flex flex-wrap items-center justify-between gap-gutter-sm">
+      <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded bg-surface-container-low/85 border border-outline-variant">
+        <span class="material-symbols-outlined text-primary text-title-lg candle-flicker" aria-hidden="true">skull</span>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant uppercase tracking-wider">Blackwood Estate • 1924</span>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm shrink-0">
+        <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded bg-secondary-container/90 text-on-secondary-container border border-secondary/40 shrink-0">
+          <span class="material-symbols-outlined text-label-sm" aria-hidden="true">visibility</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase">1 Guardian Active</span>
+        </span>
+      </div>
+    </header>
+
+    <!-- Main Menu Content -->
+    <main class="relative z-20 w-full max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl py-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+      <!-- Left Column: Title Logo & Menu Actions -->
+      <section class="lg:col-span-6 flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm">
+          <p data-design-text-token="label-lg" class="font-label text-label-lg text-primary uppercase tracking-widest">
+            2D Horror-Survival Cleaning Adventure
+          </p>
+          <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+            SPARKY: <span class="text-primary">THE CURSE OF BLACKWOOD</span>
+          </h1>
+          <p data-design-text-token="title-lg" class="font-body text-title-lg text-on-surface-variant text-pretty max-w-prose">
+            Clean the mansion. Find the treasure. Survive the one who guards it.
+          </p>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-outline italic max-w-prose">
+            &#34;Every corner hides a clue. Every shadow hides a danger.&#34;
+          </p>
+        </div>
+
+        <!-- Menu Navigation Buttons -->
+        <nav aria-label="Main Menu" class="flex flex-col gap-gutter-sm max-w-sm">
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="showNotice(&#39;Loading Blackwood Mansion Entrance...&#39;)" class="w-full inline-flex items-center justify-between px-gutter-lg py-gutter-md rounded bg-primary text-on-primary border border-primary hover:bg-primary-container hover:text-on-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-headline text-label-lg uppercase tracking-wider">PLAY GAME</span>
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">play_arrow</span>
+          </button>
+
+          <!-- COMPONENT: button-secondary -->
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="showNotice(&#39;Opening Cleaner Roster: Sparky, Mira, Arjun&#39;)" class="w-full inline-flex items-center justify-between px-gutter-lg py-gutter-md rounded bg-surface-container-high text-on-surface border border-outline-variant hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg" class="font-headline text-label-lg uppercase tracking-wider">CHARACTER SELECTION</span>
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">groups</span>
+          </button>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+            <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="showNotice(&#39;Audio, Graphics &amp; Controls Settings&#39;)" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-md rounded bg-surface-container-high text-on-surface border border-outline-variant hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">tune</span>
+              <span data-design-text-token="label-lg" class="font-headline text-label-lg uppercase">SETTINGS</span>
+            </button>
+
+            <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="showNotice(&#39;14 Mansion Trophies &amp; Secrets&#39;)" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-md rounded bg-surface-container-high text-on-surface border border-outline-variant hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">emoji_events</span>
+              <span data-design-text-token="label-lg" class="font-headline text-label-lg uppercase">ACHIEVEMENTS</span>
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+            <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="showNotice(&#39;Fastest Cleaners &amp; Highest Treasure Runs&#39;)" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-md rounded bg-surface-container-high text-on-surface border border-outline-variant hover:border-primary hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">leaderboard</span>
+              <span data-design-text-token="label-lg" class="font-headline text-label-lg uppercase">LEADERBOARD</span>
+            </button>
+
+            <button data-component-id="button-destructive" data-component-type="button" data-component-variant="destructive" type="button" onclick="showNotice(&#39;Exiting Blackwood Estate...&#39;)" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md py-gutter-md rounded bg-secondary-container/90 text-on-secondary-container border border-secondary/40 hover:bg-error-container hover:text-on-error-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">logout</span>
+              <span data-design-text-token="label-lg" class="font-headline text-label-lg uppercase">QUIT</span>
+            </button>
+          </div>
+        </nav>
+
+        <div id="menu-status" class="hidden px-gutter-md py-gutter-sm rounded bg-surface-container-high/95 border border-primary/50 text-primary font-body text-body-md max-w-sm"></div>
+      </section>
+
+      <!-- Right Column: Cleaner Crew Foreground Showcase -->
+      <section class="lg:col-span-6 flex flex-col items-end justify-end gap-gutter-md">
+        <div class="w-full grid grid-cols-1 sm:grid-cols-3 gap-gutter-md items-end">
+          <!-- Mira -->
+          <article class="rounded-md bg-surface-container-low/80 border border-outline-variant overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBnOaQ8GP5Em-Xhpe1hJ-DWafVp2oTHXf5opPcJfjclehAoEaAOyQDi0OC9t8EuEFCuVlFC1tSOTt9IpFtCh4q_VYsMQtHEDw6HnvMtVMOuJ5LGOBq98wPmp--7dslRcA6cFtFo2vsiSFNx6q8s2PxxHD17cnsVFjAkQFtjtt5g4ReiAo3_7iUyhsbxhUpBLiekinYdB3Wgbrhm-b6UL1_fnHo1zCYj9bRip1PAIo8fJ7SuMz0AUg" alt="Mira the Investigator" class="w-full h-56 md:h-64 object-cover object-top" data-stitch-original-src="624433bc18c87344===../../images/cleaner_mira.jpg">
+            <div class="p-gutter-sm border-t border-outline-variant">
+              <p data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Mira</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Investigator</p>
+            </div>
+          </article>
+
+          <!-- Sparky (Center Lead) -->
+          <article class="rounded-md bg-surface-container-low/90 border border-primary overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCfNfpENWykQrekHdM1P5kdMSd8nc0SQc_Nl-oUNfhe1KSBZ-W_QgWjknvumAQXEtoK3dAOFjDK_88OsnHh5bjQCqVPOnzXqdgmjX55w2BV5Pzh2FeAU8UWf9cexLFh3Y54TLykE7EmaQ0Bsd_I_ieBZor7UZtVYRm4-gMi--GNkzyL5v8q0TKOOC81UuQI9FEozFky4iuLqvMHTP86DJxOKMOZimqnv0vbhn7C9U8iwzn4VqAYE-MTHQ" alt="Sparky the Lead Cleaner" class="w-full h-64 md:h-80 object-cover object-top" data-stitch-original-src="3fccd383b3692c33===../../images/cleaner_sparky.jpg">
+            <div class="p-gutter-sm border-t border-primary/50 bg-surface-container/90">
+              <p data-design-text-token="title-lg" class="font-headline text-title-lg text-primary">Sparky</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface">Lead Cleaner</p>
+            </div>
+          </article>
+
+          <!-- Arjun -->
+          <article class="rounded-md bg-surface-container-low/80 border border-outline-variant overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHwoacs6BpqlbqsQON27We-oV-xeAtB0Qwa-MF3S-aVfC66ZyVpkbuPRiimHiD4vU9YIRt898GtBWQEvdeTyJLW9WD7ylC_alWvL7H7fuTqpIFIWx3737VpwzaYeVGlX95o4841OH18aGmxKF-M8jtZ1KyO15yS7LZsHLhXhlgXEI-M6vRTMuMZOqX0kf7f_YuRQXPHlHLeDjVlYCsgg8_amnAZf7qADHy1jN7LCdqU3T6wfvNqbql" alt="Arjun the Technician" class="w-full h-56 md:h-64 object-cover object-top" data-stitch-original-src="b6f5389828917c01===../../images/cleaner_arjun.jpg">
+            <div class="p-gutter-sm border-t border-outline-variant">
+              <p data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Arjun</p>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Technician</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom Contract Bar -->
+    <footer class="relative z-20 w-full max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl pb-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md border-t border-outline-variant/50 pt-gutter-md">
+      <div class="flex flex-wrap items-center gap-gutter-sm">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant uppercase">Contract Offer:</span>
+        <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums">₹20,00,000 (₹20 Lakh)</span>
+      </div>
+      <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-outline">
+        WASD Move • E Interact • Space Use Tool
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    function showNotice(msg) {
+      var el = document.getElementById('menu-status');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+    }
+  </script>
+
+
+</body></html>

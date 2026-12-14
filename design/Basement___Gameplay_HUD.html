@@ -1,0 +1,220 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Basement Gameplay — SPARKY: THE CURSE OF BLACKWOOD</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1d9f568a7dc52a42===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#EEC05B',
+        'on-primary': '#402D00',
+        'primary-container': '#C89D3C',
+        'on-primary-container': '#261A00',
+        'secondary': '#FFB3B2',
+        'on-secondary': '#640A16',
+        'secondary-container': '#87262C',
+        'on-secondary-container': '#FFDAD9',
+        'tertiary': '#DABAF5',
+        'on-tertiary': '#3E2555',
+        'tertiary-container': '#553B6D',
+        'on-tertiary-container': '#F1DBFF',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#151219',
+        'on-background': '#E8E0EA',
+        'surface': '#151219',
+        'surface-dim': '#100D14',
+        'surface-bright': '#3C3840',
+        'surface-container-lowest': '#100D14',
+        'surface-container-low': '#1D1A21',
+        'surface-container': '#221E26',
+        'surface-container-high': '#2C2830',
+        'surface-container-highest': '#37333B',
+        'on-surface': '#E8E0EA',
+        'surface-variant': '#4E4636',
+        'on-surface-variant': '#D2C5B1',
+        'outline': '#9A8F7D',
+        'outline-variant': '#4E4636',
+        'inverse-surface': '#E8E0EA',
+        'inverse-on-surface': '#332F37',
+        'inverse-primary': '#795900',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '10px',
+        'lg': '14px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cinzel"', 'sans-serif'],
+        'headline': ['"Cinzel"', 'sans-serif'],
+        'title': ['"Proza Libre"', 'sans-serif'],
+        'body': ['"Proza Libre"', 'sans-serif'],
+        'label': ['"Proza Libre"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '1px', fontWeight: '700' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '1px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0.75px', fontWeight: '700' }],
+        'headline-lg': ['30px', { lineHeight: '38px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '18px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Proza+Libre:wght@400;600&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-secondary selection:text-on-secondary">
+
+  <div class="relative min-h-screen w-full overflow-hidden flex flex-col justify-between">
+    <!-- Darker, Dangerous Basement Environment -->
+    <img src="https://lh3.googleusercontent.com/aida/ALJJyrDhUVZvyapTLg4_y22Hq72ZG7k1POfBX-JF63NucNI7I6jVEZGHV5i0ZKveTYPRoRcAI6uBGXfN5hj0T6MIW3N9Nvfkr509pTMCDGB7779XnwZSJ2tNYgV5OCJBlu8dHVpkq0wemdUEMtr5Lf-Cf4d9nvJMhA8ORJjVx90pnw_D5vv0rNuUrZlJHAv7RBOB6BsA-AGSzKeuDTMVKsBVvi05qM7Cthmsk7Lu2wAE_MkvRCyGbPISeUzHkMCTWQ" alt="Dark Blackwood Mansion Basement with rusty shelves, wooden crates, blood-stained walls, and hidden iron door" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="0c1a43f81215013f===../../images/basement_interior.jpg">
+    <div class="absolute inset-0 bg-gradient-to-t from-surface-dim/95 via-surface-dim/25 to-surface-dim/85 pointer-events-none"></div>
+
+    <!-- Interactive Basement Hotspots -->
+    <div class="absolute inset-0 z-10 pointer-events-none">
+      <div class="absolute bottom-28 left-1/4 flex flex-col items-center gap-gutter-xs pointer-events-auto">
+        <div class="w-16 h-20 md:w-20 md:h-24 rounded-md overflow-hidden border-2 border-secondary bg-surface-container-lowest">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHwoacs6BpqlbqsQON27We-oV-xeAtB0Qwa-MF3S-aVfC66ZyVpkbuPRiimHiD4vU9YIRt898GtBWQEvdeTyJLW9WD7ylC_alWvL7H7fuTqpIFIWx3737VpwzaYeVGlX95o4841OH18aGmxKF-M8jtZ1KyO15yS7LZsHLhXhlgXEI-M6vRTMuMZOqX0kf7f_YuRQXPHlHLeDjVlYCsgg8_amnAZf7qADHy1jN7LCdqU3T6wfvNqbql" alt="Arjun in the Basement" class="w-full h-full object-cover object-top" data-stitch-original-src="b6f5389828917c01===../../images/cleaner_arjun.jpg">
+        </div>
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm px-gutter-sm py-gutter-xs rounded bg-surface-container-low/95 text-primary border border-primary/50">
+          ARJUN
+        </span>
+      </div>
+
+      <!-- Hidden Vault Door Hotspot -->
+      <button type="button" onclick="document.getElementById(&#39;basement-status&#39;).textContent = &#39;Vault Key + Map aligned! Hidden iron door unlocked.&#39;" class="pointer-events-auto absolute top-1/2 left-1/2 -translate-x-1/2 flex flex-col items-center gap-gutter-xs group focus-visible:outline-none">
+        <span class="px-gutter-md py-gutter-xs rounded bg-surface-container-low/95 border border-primary text-primary flex items-center gap-gutter-xs group-hover:bg-primary group-hover:text-on-primary transition-colors duration-state-change">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm">[E]</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">Unlock Hidden Vault Door</span>
+        </span>
+        <span class="w-4 h-4 rounded-full bg-primary border-2 border-surface-dim"></span>
+      </button>
+    </div>
+
+    <!-- TOP HUD CLUSTER -->
+    <header class="relative z-20 w-full p-gutter-md lg:p-gutter-lg flex flex-wrap items-start justify-between gap-gutter-md">
+      <div class="flex flex-col gap-gutter-sm w-full sm:w-72">
+        <div class="p-gutter-md rounded-md bg-surface-container-low/95 border border-secondary/70 flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase">High Danger • Fear</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-secondary tabular-nums">Fear 68%</span>
+          </div>
+          <div class="w-full h-2.5 rounded-full bg-surface-container-highest overflow-hidden">
+            <div class="h-full bg-secondary w-2/3"></div>
+          </div>
+          <div class="flex items-center justify-between pt-gutter-xs border-t border-outline-variant/60">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase">Guardian Activity</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-secondary-container bg-secondary-container px-gutter-sm py-gutter-xs rounded">STRONG</span>
+          </div>
+        </div>
+
+        <div id="basement-status" class="p-gutter-sm rounded-md bg-surface-container-low/90 border border-outline-variant font-body text-body-md text-on-surface">
+          Blood stains on the east wall point toward the hidden iron door.
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-gutter-md px-gutter-lg py-gutter-sm rounded-md bg-surface-container-low/95 border border-secondary/50">
+        <div class="flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-secondary text-title-lg" aria-hidden="true">timer</span>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-on-surface tabular-nums">06:42</span>
+        </div>
+        <span class="text-outline-variant">|</span>
+        <div class="flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">cleaning_services</span>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums">86%</span>
+        </div>
+        <span class="text-outline-variant">|</span>
+        <div class="flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-primary text-title-lg" aria-hidden="true">vpn_key</span>
+          <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums">Key 1 / 1</span>
+        </div>
+      </div>
+
+      <aside class="hidden sm:flex flex-col gap-gutter-xs p-gutter-sm rounded-md bg-surface-container-low/90 border border-secondary/50 w-48">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-secondary uppercase">Basement</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">B1</span>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-xs">
+          <div class="h-8 rounded-sm bg-secondary-container/60 border border-secondary flex items-center justify-center">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-secondary-container">CELLAR</span>
+          </div>
+          <div class="h-8 rounded-sm bg-primary/20 border border-primary flex items-center justify-center">
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-primary">VAULT</span>
+          </div>
+        </div>
+      </aside>
+    </header>
+
+    <!-- BOTTOM HUD CLUSTER -->
+    <footer class="relative z-20 w-full p-gutter-md lg:p-gutter-lg flex flex-wrap items-end justify-between gap-gutter-md">
+      <div class="px-gutter-md py-gutter-sm rounded-md bg-surface-container-low/95 border border-primary/60 flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-primary text-headline-md" aria-hidden="true">build</span>
+        <div>
+          <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant uppercase">Equipped Tool</p>
+          <p data-design-text-token="label-lg" class="font-label text-label-lg text-primary">Master Wrench &amp; Cross</p>
+        </div>
+      </div>
+
+      <div class="px-gutter-md py-gutter-sm rounded-md bg-surface-container-low/95 border border-outline-variant">
+        <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant">
+          WASD/Arrows: Move • E: Unlock Door • Space: Sacred Cross
+        </p>
+      </div>
+    </footer>
+  </div>
+
+
+
+</body></html>

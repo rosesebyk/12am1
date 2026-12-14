@@ -1,0 +1,6 @@
+{
+  "name": "Sparky: The Curse of Blackwood",
+  "description": "A 2D horror-survival cleaning adventure set inside the cursed Blackwood Manor. Clean the estate, inspect suspicious objects for clues, survive the Blackwood Guardian, and uncover the ₹20 billion secret.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
