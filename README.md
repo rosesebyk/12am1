@@ -8,7 +8,9 @@
 
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/ab1f8bcb-77ce-4032-893d-dbb0ee016337
+git add README.md
+git commit -m "Resolve README merge conflict"
+git push -u origin main
 
 ## Run Locally
 
