@@ -27,4 +27,4 @@ git push -u origin main
    ```bash
    npm run dev
    ```
-
+live website: https://12am1.vercel.app
